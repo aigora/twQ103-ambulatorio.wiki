@@ -75,9 +75,7 @@ void Guardar(char nombreficheroC[],char nombreficheroP[],cita[],paciente[]);
 void leerficheros(char nombreficheroC[],char nombreficheroP[]);
 ```
 
-Por último, como datos adicionales:
--El diagrama de flujo: ![](file:///C:/Users/loren/Desktop/diagrama%20flujo.pdf)
--El trabajo final subido al repositorio es el llamado "Ambulatorio-Trabajo definitivo"
+Por último, como datos adicional comentar que el trabajo final y completo, subido al repositorio es el llamado "Ambulatorio-Trabajo definitivo" con sus respectivos ficheros "citas.txt" y "pacientes.txt".
 
 
 
