@@ -41,10 +41,14 @@ printf("\nIntroduzca el numero de opcion que desea realizar.\n");
 	        printf("\nOpcion 7: Guardar y salir.");
 ```
 Para el menú se ha utilizado principalmente un switch-case y un do-while (mientras que la opción sea distinta de 7 al acabar una opción se volverá a mostrar el menú principal del programa, y en el caso de que el usuario introduzca por teclado la opción 7, se guardarán los datos introducidos y se cerrará el programa).
+
 Se podría decir que el menú está principalmente dividido en dos partes: pacientes y citas.
-Tanto para los pacientes como para las citas, se ha definido para 3 fichas y para 3 consultas (durante la realización del trabajo, se replanteó introducir por teclado el numero de estos anteriores, pero al utilizar los condicionales if-else dentro del bucle for, dio problemas y se optó por definir los numeros desde un principio para que el programa tuviera los menos errores posibles).
+Tanto para los pacientes y las citas, está definido para manejar el programa con 3 fichas de pacientes y 3 consultas de citas (durante la realización del trabajo, se replanteó introducir por teclado el numero de estos anteriores, pero al utilizar los condicionales if-else dentro del bucle for, dio problemas y se optó por definir los números desde un principio para que el programa tuviera los menos errores posibles).
+
 Para los *pacientes* y *citas*, hay tres opciones principales: Introducir nuevos datos, modificar datos e imprimir datos por pantalla.
+
 Para introducir datos de pacientes y citas, se ha utilizado el concepto de "fichas" y "consultas" para que quien maneje el programa, decida en que fichas (1, 2 o 3) o consultas (1, 2 o 3), se almacenen los datos nuevos mediante un switch-case.
+
 La estructura *paciente* está definida así:
 ```
 typedef struct
